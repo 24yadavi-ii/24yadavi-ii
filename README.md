@@ -117,3 +117,32 @@ To become a Robotics and AI Engineer and develop intelligent autonomous systems 
   <img src="https://streak-stats.demolab.com?user=24yadavi-ii&theme=tokyonight&hide_border=true"/>
 </p>
 
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/24yadavi-ii">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ishika-yadav-580047431/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 💡 My Interests
+
+- Robotics and Autonomous Systems
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- Intelligent Automation
+
+---
+
+<p align="center">
+  <b>✨ Learning, Building and Innovating! ✨</b>
+</p>
+
