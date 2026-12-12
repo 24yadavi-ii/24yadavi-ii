@@ -102,3 +102,18 @@ To become a Robotics and AI Engineer and develop intelligent autonomous systems 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=24yadavi-ii&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=24yadavi-ii&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=24yadavi-ii&theme=tokyonight&hide_border=true"/>
+</p>
+
