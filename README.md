@@ -1,16 +1,87 @@
-## Hi there 👋
 
-<!--
-**24yadavi-ii/24yadavi-ii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Ishika Yadav</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Robotics & Artificial Intelligence Engineering Student</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about Robotics, Artificial Intelligence, Machine Learning and building intelligent systems.
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Third-year Robotics and Artificial Intelligence Engineering student.
+- 🤖 Interested in Robotics, AI and Autonomous Systems.
+- 💻 Working with Python and ROS 2.
+- 🧠 Exploring Machine Learning and Deep Learning.
+- 🔌 Interested in IoT, Arduino and ESP32.
+- 🚀 Always learning and building new projects.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C++
+
+**Robotics & Hardware**
+- ROS 2
+- Arduino
+- ESP32
+- IoT
+
+**AI & Machine Learning**
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- RAG
+- LangChain
+- FAISS
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Streamlit
+
+---
+
+## 🚀 My Projects
+
+| Project | Description |
+|---|---|
+| Heart Disease Detection | ANN-based prediction project |
+| RAG Project | Retrieval Augmented Generation project |
+| Employee Management System | Employee management application |
+| Streamlit Tutorial | Learning and experimenting with Streamlit |
+
+---
+
+## 🌱 Currently Learning
+
+- Robotics and Autonomous Systems
+- ROS 2 and Navigation
+- Computer Vision
+- Advanced Machine Learning
+- AI-powered Applications
+
+---
+
+## 🎯 Career Goal
+
+To become a Robotics and AI Engineer and develop intelligent autonomous systems that solve real-world problems.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [@24yadavi-ii](https://github.com/24yadavi-ii)
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
